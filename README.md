@@ -4,7 +4,7 @@
   <img src="./assets/hero.svg" width="100%" alt="Jonas Gorges, Robotic Application Engineer: dotted 3D wordmark next to an ASCII portrait, with live GitHub stats" />
 </p>
 
-<p align="center"><b>Robotic Application Engineer</b> · Stuttgart</p>
+<p align="center"><b>Robotic Proof of Concept (PoC) Engineer</b> · Stuttgart</p>
 <p align="center">// Robotics in the field // M.Sc. Integrative Technologies and Architectural Design Research (ITECH)</p>
 <p align="center"><a href="https://github.com/JonasGorges">GitHub</a></p>
 
