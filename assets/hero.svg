@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-label="Jonas Gorges, Robotic Application Engineer">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-label="Jonas Gorges, Robotic Proof of Concept Engineer">
 <defs>
   <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#111a30" stroke-width="1"/></pattern>
   <radialGradient id="halo"><stop offset="0" stop-color="#3b6cff" stop-opacity=".35"/><stop offset="1" stop-color="#3b6cff" stop-opacity="0"/></radialGradient>
@@ -50,7 +50,7 @@
     <g clip-path="url(#wmclip)"><rect x="-200" y="80" width="120" height="260" fill="url(#sheen)" opacity=".5" transform="skewX(-18)">
       <animate attributeName="x" values="-200;-200;700" keyTimes="0;.6;1" dur="8s" repeatCount="indefinite"/></rect></g>
   </g>
-  <text x="64" y="368" font-size="17" font-weight="700" class="t">Robotic Application Engineer</text>
+  <text x="64" y="368" font-size="17" font-weight="700" class="t">Robotic Proof of Concept Engineer</text>
   <text x="64" y="394" font-size="12" class="m">Stuttgart  ·  M.Sc. ITECH, University of Stuttgart</text>
 
   <circle cx="770" cy="252" r="168" fill="#0b1328" fill-opacity=".7" stroke="#6e9bff" stroke-opacity=".35"/>

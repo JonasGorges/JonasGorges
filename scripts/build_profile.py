@@ -237,7 +237,7 @@ def hero(d, s):
     <g clip-path="url(#wmclip)"><rect x="-200" y="80" width="120" height="260" fill="url(#sheen)" opacity=".5" transform="skewX(-18)">
       <animate attributeName="x" values="-200;-200;700" keyTimes="0;.6;1" dur="8s" repeatCount="indefinite"/></rect></g>
   </g>
-  <text x="{X0}" y="368" font-size="17" font-weight="700" class="t">Robotic Application Engineer</text>
+  <text x="{X0}" y="368" font-size="17" font-weight="700" class="t">Robotic Proof of Concept Engineer</text>
   <text x="{X0}" y="394" font-size="12" class="m">{esc(d["location"])}  ·  M.Sc. ITECH, University of Stuttgart</text>
 
   <circle cx="{CX}" cy="{CY}" r="{R}" fill="#0b1328" fill-opacity=".7" stroke="{ACC}" stroke-opacity=".35"/>
@@ -249,7 +249,7 @@ def hero(d, s):
   {statrow}
   <text x="{W-X0}" y="540" text-anchor="end" font-size="9" class="m">auto-updated daily</text>
 """
-    save("hero.svg", card(W, H, None, "Jonas Gorges, Robotic Application Engineer", body, css, defs))
+    save("hero.svg", card(W, H, None, "Jonas Gorges, Robotic Proof of Concept Engineer", body, css, defs))
 
 
 # ------------------------------------------------------------------ focus
