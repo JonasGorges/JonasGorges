@@ -6,7 +6,7 @@
 <p><sub>RECRUITER SIGNAL BRIEF · jonasgorges</sub></p>
 <h1>Jonas Gorges</h1>
 <h2>Backend or systems engineer</h2>
-<p>// Robotic Application Engineer 
+<p>// Proof of Concept (PoC) Engineer 
 // M.Sc. Integrative Technologies and Architectural Design Research</p>
 <p><strong>● Building and sharing work in public</strong></p>
 <p><sub>Based in Stuttgart</sub></p>
