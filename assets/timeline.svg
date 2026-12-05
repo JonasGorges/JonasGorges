@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="340" viewBox="0 0 1000 340" role="img" aria-label="Where the work went next">
+<defs>
+  <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#111a30" stroke-width="1"/></pattern>
+  <radialGradient id="halo"><stop offset="0" stop-color="#3b6cff" stop-opacity=".35"/><stop offset="1" stop-color="#3b6cff" stop-opacity="0"/></radialGradient>
+  <clipPath id="frame"><rect width="1000" height="340" rx="20"/></clipPath>
+  
+</defs>
+<style>
+  text { font-family: ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono','Liberation Mono',monospace; }
+  .lbl { font-size: 10px; letter-spacing: 3px; fill: #7d8aa6; }
+  .ttl { font-size: 21px; font-weight: 700; fill: #e6edf3; }
+  .t { fill: #e6edf3; } .m { fill: #7d8aa6; } .acc { fill: #6e9bff; }
+  .fade { }
+  @keyframes fade { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+  .pulse { animation: pulse 2.4s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+  @keyframes pulse { 50% { opacity: .35; transform: scale(.8); } }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; opacity: 1 !important; } }
+</style>
+<g clip-path="url(#frame)">
+  <rect width="1000" height="340" fill="#0a0f1d"/>
+  <rect width="1000" height="340" fill="url(#grid)" opacity=".6"/>
+  <text class="lbl" x="34" y="44">PROJECT LAUNCH SEQUENCE</text><text class="ttl" x="34" y="78">Where the work went next</text><line x1="34" x2="966" y1="104" y2="104" stroke="#2a3555" stroke-dasharray="6 10"/>
+  <line x1="60" x2="940" y1="210" y2="210" stroke="#1c2640"/><line x1="60" x2="940" y1="210" y2="210" stroke="#6e9bff" stroke-dasharray="10 12" stroke-opacity=".6"><animate attributeName="stroke-dashoffset" values="0;-44" dur="2s" repeatCount="indefinite"/></line>
+  <g class="fade" style="animation-delay:0.2s">
+    <line x1="110" x2="110" y1="210" y2="180" stroke="#6e9bff" stroke-opacity=".4"/>
+    <circle cx="110" cy="210" r="14" fill="#12204a" stroke="#6e9bff" stroke-dasharray="3 4"/>
+    <circle class="pulse" cx="110" cy="210" r="5" fill="#6e9bff"/>
+    <text x="110" y="136" text-anchor="middle" font-size="9.5" class="m">01 / Nov 2023</text>
+    <text x="110" y="152" text-anchor="middle" font-size="11.5" font-weight="700" class="t">ITECH_HopsExample</text>
+    <text x="110" y="167" text-anchor="middle" font-size="9" class="m" style="fill:#6e9bff">Python · fork</text>
+  </g>
+  <g class="fade" style="animation-delay:0.38s">
+    <line x1="266" x2="266" y1="210" y2="232" stroke="#6e9bff" stroke-opacity=".4"/>
+    <circle cx="266" cy="210" r="14" fill="#12204a" stroke="#6e9bff" stroke-dasharray="3 4"/>
+    <circle class="pulse" cx="266" cy="210" r="5" fill="#a9c1ff"/>
+    <text x="266" y="242" text-anchor="middle" font-size="9.5" class="m">02 / Feb 2024</text>
+    <text x="266" y="258" text-anchor="middle" font-size="11.5" font-weight="700" class="t">Computational-Design-…</text>
+    <text x="266" y="273" text-anchor="middle" font-size="9" class="m" style="fill:#6e9bff">Python</text>
+  </g>
+  <g class="fade" style="animation-delay:0.56s">
+    <line x1="422" x2="422" y1="210" y2="180" stroke="#6e9bff" stroke-opacity=".4"/>
+    <circle cx="422" cy="210" r="14" fill="#12204a" stroke="#6e9bff" stroke-dasharray="3 4"/>
+    <circle class="pulse" cx="422" cy="210" r="5" fill="#6e9bff"/>
+    <text x="422" y="136" text-anchor="middle" font-size="9.5" class="m">03 / Jul 2025</text>
+    <text x="422" y="152" text-anchor="middle" font-size="11.5" font-weight="700" class="t">Camera-Calibration-wi…</text>
+    <text x="422" y="167" text-anchor="middle" font-size="9" class="m" style="fill:#6e9bff">Python · fork</text>
+  </g>
+  <g class="fade" style="animation-delay:0.74s">
+    <line x1="578" x2="578" y1="210" y2="232" stroke="#6e9bff" stroke-opacity=".4"/>
+    <circle cx="578" cy="210" r="14" fill="#12204a" stroke="#6e9bff" stroke-dasharray="3 4"/>
+    <circle class="pulse" cx="578" cy="210" r="5" fill="#6e9bff"/>
+    <text x="578" y="242" text-anchor="middle" font-size="9.5" class="m">04 / Aug 2025</text>
+    <text x="578" y="258" text-anchor="middle" font-size="11.5" font-weight="700" class="t">RL-for-KUKA-pick-and-…</text>
+    <text x="578" y="273" text-anchor="middle" font-size="9" class="m" style="fill:#6e9bff">Python · fork</text>
+  </g>
+  <g class="fade" style="animation-delay:0.9199999999999999s">
+    <line x1="734" x2="734" y1="210" y2="180" stroke="#6e9bff" stroke-opacity=".4"/>
+    <circle cx="734" cy="210" r="14" fill="#12204a" stroke="#6e9bff" stroke-dasharray="3 4"/>
+    <circle class="pulse" cx="734" cy="210" r="5" fill="#6e9bff"/>
+    <text x="734" y="136" text-anchor="middle" font-size="9.5" class="m">05 / Aug 2025</text>
+    <text x="734" y="152" text-anchor="middle" font-size="11.5" font-weight="700" class="t">pybullet-tutorials</text>
+    <text x="734" y="167" text-anchor="middle" font-size="9" class="m" style="fill:#6e9bff">Python · fork</text>
+  </g>
+  <g class="fade" style="animation-delay:1.0999999999999999s">
+    <line x1="890" x2="890" y1="210" y2="232" stroke="#6e9bff" stroke-opacity=".4"/>
+    <circle cx="890" cy="210" r="14" fill="#12204a" stroke="#6e9bff" stroke-dasharray="3 4"/>
+    <circle class="pulse" cx="890" cy="210" r="5" fill="#a9c1ff"/>
+    <text x="890" y="242" text-anchor="middle" font-size="9.5" class="m">06 / Aug 2026</text>
+    <text x="890" y="258" text-anchor="middle" font-size="11.5" font-weight="700" class="t">JonasGorges</text>
+    <text x="890" y="273" text-anchor="middle" font-size="9" class="m" style="fill:#6e9bff">Open source</text>
+  </g><text x="34" y="314" font-size="10" class="m">6 repositories · ordered by last activity</text>
+</g>
+<rect x=".5" y=".5" width="999" height="339" rx="20" fill="none" stroke="#1c2640"/>
+</svg>

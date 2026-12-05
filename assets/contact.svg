@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-label="Build the next chapter">
+<defs>
+  <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#111a30" stroke-width="1"/></pattern>
+  <radialGradient id="halo"><stop offset="0" stop-color="#3b6cff" stop-opacity=".35"/><stop offset="1" stop-color="#3b6cff" stop-opacity="0"/></radialGradient>
+  <clipPath id="frame"><rect width="1000" height="300" rx="20"/></clipPath>
+  
+</defs>
+<style>
+  text { font-family: ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono','Liberation Mono',monospace; }
+  .lbl { font-size: 10px; letter-spacing: 3px; fill: #7d8aa6; }
+  .ttl { font-size: 21px; font-weight: 700; fill: #e6edf3; }
+  .t { fill: #e6edf3; } .m { fill: #7d8aa6; } .acc { fill: #6e9bff; }
+  .fade { }
+  @keyframes fade { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+  .pulse { animation: pulse 2.4s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+  @keyframes pulse { 50% { opacity: .35; transform: scale(.8); } }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; opacity: 1 !important; } }
+</style>
+<g clip-path="url(#frame)">
+  <rect width="1000" height="300" fill="#0a0f1d"/>
+  <rect width="1000" height="300" fill="url(#grid)" opacity=".6"/>
+  <text class="lbl" x="34" y="44">OPEN CHANNEL</text><text class="ttl" x="34" y="78">Build the next chapter</text><line x1="34" x2="966" y1="104" y2="104" stroke="#2a3555" stroke-dasharray="6 10"/>
+  
+  <circle cx="840" cy="180" r="80" fill="#121d42" stroke="#6e9bff" stroke-opacity=".5"/>
+  <circle cx="840" cy="180" r="56" fill="none" stroke="#6e9bff" stroke-opacity=".35" stroke-dasharray="40 14"><animateTransform attributeName="transform" type="rotate" from="0 840 180" to="360 840 180" dur="18s" repeatCount="indefinite"/></circle>
+  <circle cx="840" cy="180" r="10" fill="none" stroke="#a9c1ff"><animate attributeName="r" values="10;78" dur="3s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0" dur="3s" repeatCount="indefinite"/></circle>
+  <circle cx="840" cy="180" r="5" fill="#a9c1ff"/>
+  <g class="fade" style="animation-delay:.2s">
+    <circle cx="50" cy="150" r="11" fill="none" stroke="#6e9bff"/><circle cx="50" cy="150" r="4" fill="#6e9bff"/>
+    <text class="lbl" x="76" y="154">GITHUB</text>
+    <text x="200" y="155" font-size="13" font-weight="700" class="t">@jonasgorges</text>
+  </g>
+  <g class="fade" style="animation-delay:.4s">
+    <circle cx="50" cy="196" r="11" fill="none" stroke="#6e9bff"/><circle cx="50" cy="196" r="4" fill="#6e9bff"/>
+    <text class="lbl" x="76" y="200">BASED IN</text>
+    <text x="200" y="201" font-size="13" font-weight="700" class="t">Stuttgart</text>
+  </g>
+  <g class="fade" style="animation-delay:.6s">
+    <circle cx="50" cy="242" r="11" fill="none" stroke="#6e9bff"/><circle class="pulse" cx="50" cy="242" r="4" fill="#3fb950"/>
+    <text class="lbl" x="76" y="246">INTERESTS</text>
+    <text x="200" y="247" font-size="13" font-weight="700" class="t">Robotics · automation · computational design</text>
+  </g>
+</g>
+<rect x=".5" y=".5" width="999" height="299" rx="20" fill="none" stroke="#1c2640"/>
+</svg>

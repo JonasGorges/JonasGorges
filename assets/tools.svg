@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="330" viewBox="0 0 1000 330" role="img" aria-label="The tools behind the work">
+<defs>
+  <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#111a30" stroke-width="1"/></pattern>
+  <radialGradient id="halo"><stop offset="0" stop-color="#3b6cff" stop-opacity=".35"/><stop offset="1" stop-color="#3b6cff" stop-opacity="0"/></radialGradient>
+  <clipPath id="frame"><rect width="1000" height="330" rx="20"/></clipPath>
+  
+</defs>
+<style>
+  text { font-family: ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono','Liberation Mono',monospace; }
+  .lbl { font-size: 10px; letter-spacing: 3px; fill: #7d8aa6; }
+  .ttl { font-size: 21px; font-weight: 700; fill: #e6edf3; }
+  .t { fill: #e6edf3; } .m { fill: #7d8aa6; } .acc { fill: #6e9bff; }
+  .fade { }
+  @keyframes fade { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+  .pulse { animation: pulse 2.4s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+  @keyframes pulse { 50% { opacity: .35; transform: scale(.8); } }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; opacity: 1 !important; } }
+</style>
+<g clip-path="url(#frame)">
+  <rect width="1000" height="330" fill="#0a0f1d"/>
+  <rect width="1000" height="330" fill="url(#grid)" opacity=".6"/>
+  <text class="lbl" x="34" y="44">TECHNOLOGY SPECTRUM</text><text class="ttl" x="34" y="78">The tools behind the work</text><line x1="34" x2="966" y1="104" y2="104" stroke="#2a3555" stroke-dasharray="6 10"/>
+  
+  <g class="fade" style="animation-delay:0.15s">
+    <rect x="40" y="128" width="18" height="18" rx="5" fill="none" stroke="#6e9bff" stroke-opacity=".8"/>
+    <circle cx="49" cy="137" r="3" fill="#6e9bff"/>
+    <text x="70" y="142" font-size="14" font-weight="700" class="t">Python</text>
+    <text x="70" y="162" font-size="10.5" class="m">100% of public code</text>
+    <rect x="40" y="178" width="250" height="3" rx="1.5" fill="#2a3555"/>
+    <rect x="40" y="178" width="250" height="3" rx="1.5" fill="#6e9bff"></rect>
+  </g>
+  <g class="fade" style="animation-delay:0.25s">
+    <rect x="352" y="128" width="18" height="18" rx="5" fill="none" stroke="#6e9bff" stroke-opacity=".8"/>
+    <circle cx="361" cy="137" r="3" fill="#6e9bff"/>
+    <text x="382" y="142" font-size="14" font-weight="700" class="t">OpenCV</text>
+    <text x="382" y="162" font-size="10.5" class="m">computer vision</text>
+    <rect x="352" y="178" width="250" height="3" rx="1.5" fill="#2a3555"/>
+    <rect x="352" y="178" width="250" height="3" rx="1.5" fill="#6e9bff"></rect>
+  </g>
+  <g class="fade" style="animation-delay:0.35s">
+    <rect x="664" y="128" width="18" height="18" rx="5" fill="none" stroke="#6e9bff" stroke-opacity=".8"/>
+    <circle cx="673" cy="137" r="3" fill="#6e9bff"/>
+    <text x="694" y="142" font-size="14" font-weight="700" class="t">PyBullet</text>
+    <text x="694" y="162" font-size="10.5" class="m">simulation</text>
+    <rect x="664" y="178" width="250" height="3" rx="1.5" fill="#2a3555"/>
+    <rect x="664" y="178" width="250" height="3" rx="1.5" fill="#6e9bff"></rect>
+  </g>
+  <g class="fade" style="animation-delay:0.45000000000000007s">
+    <rect x="40" y="232" width="18" height="18" rx="5" fill="none" stroke="#6e9bff" stroke-opacity=".8"/>
+    <circle cx="49" cy="241" r="3" fill="#6e9bff"/>
+    <text x="70" y="246" font-size="14" font-weight="700" class="t">KUKA</text>
+    <text x="70" y="266" font-size="10.5" class="m">industrial robots</text>
+    <rect x="40" y="282" width="250" height="3" rx="1.5" fill="#2a3555"/>
+    <rect x="40" y="282" width="250" height="3" rx="1.5" fill="#6e9bff"></rect>
+  </g>
+  <g class="fade" style="animation-delay:0.55s">
+    <rect x="352" y="232" width="18" height="18" rx="5" fill="none" stroke="#6e9bff" stroke-opacity=".8"/>
+    <circle cx="361" cy="241" r="3" fill="#6e9bff"/>
+    <text x="382" y="246" font-size="14" font-weight="700" class="t">Rhino / Grasshopper</text>
+    <text x="382" y="266" font-size="10.5" class="m">computational design</text>
+    <rect x="352" y="282" width="250" height="3" rx="1.5" fill="#2a3555"/>
+    <rect x="352" y="282" width="250" height="3" rx="1.5" fill="#6e9bff"></rect>
+  </g>
+  <g class="fade" style="animation-delay:0.65s">
+    <rect x="664" y="232" width="18" height="18" rx="5" fill="none" stroke="#6e9bff" stroke-opacity=".8"/>
+    <circle cx="673" cy="241" r="3" fill="#6e9bff"/>
+    <text x="694" y="246" font-size="14" font-weight="700" class="t">Git</text>
+    <text x="694" y="266" font-size="10.5" class="m">workflow</text>
+    <rect x="664" y="282" width="250" height="3" rx="1.5" fill="#2a3555"/>
+    <rect x="664" y="282" width="250" height="3" rx="1.5" fill="#6e9bff"></rect>
+  </g>
+</g>
+<rect x=".5" y=".5" width="999" height="329" rx="20" fill="none" stroke="#1c2640"/>
+</svg>

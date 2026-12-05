@@ -1,0 +1,21 @@
+{
+  "login": "JonasGorges",
+  "name": "Jonas Gorges",
+  "location": "Stuttgart",
+  "followers": 2,
+  "total_contributions": 9,
+  "today": "2026-12-05",
+  "calendar": {
+    "2025-12-24": 2,
+    "2026-08-16": 1,
+    "2026-12-05": 6
+  },
+  "repos": [
+    {"name": "JonasGorges", "description": "Config files for my GitHub profile.", "language": null, "stars": 0, "fork": false, "pushed": "2026-08-16"},
+    {"name": "Computational-Design-Assignment", "description": "ITECH - Final Assignment in Computational Design Class", "language": "Python", "stars": 0, "fork": false, "pushed": "2024-02-28"},
+    {"name": "pybullet-tutorials", "description": "PyBullet simulation tutorials", "language": "Python", "stars": 0, "fork": true, "pushed": "2025-08-21"},
+    {"name": "RL-for-KUKA-pick-and-place", "description": "Reinforcement learning for KUKA pick-and-place", "language": "Python", "stars": 0, "fork": true, "pushed": "2025-08-06"},
+    {"name": "Camera-Calibration-with-ChArUco-Board", "description": "Camera calibration with a ChArUco board", "language": "Python", "stars": 0, "fork": true, "pushed": "2025-07-30"},
+    {"name": "ITECH_HopsExample", "description": "Grasshopper Hops example", "language": "Python", "stars": 0, "fork": true, "pushed": "2023-11-29"}
+  ]
+}
