@@ -108,4 +108,4 @@
 </tr>
 </table>
 
-<p align="center"><sub>Jonas Gorges · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=jonasgorges">GitSkins</a></sub></p>
+<p align="center"><sub>Jonas Gorges</sub></p>
