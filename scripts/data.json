@@ -3,19 +3,61 @@
   "name": "Jonas Gorges",
   "location": "Stuttgart",
   "followers": 2,
-  "total_contributions": 9,
+  "total_contributions": 10,
   "today": "2026-12-05",
   "calendar": {
     "2025-12-24": 2,
     "2026-08-16": 1,
-    "2026-12-05": 6
+    "2026-12-05": 7
   },
   "repos": [
-    {"name": "JonasGorges", "description": "Config files for my GitHub profile.", "language": null, "stars": 0, "fork": false, "pushed": "2026-08-16"},
-    {"name": "Computational-Design-Assignment", "description": "ITECH - Final Assignment in Computational Design Class", "language": "Python", "stars": 0, "fork": false, "pushed": "2024-02-28"},
-    {"name": "pybullet-tutorials", "description": "PyBullet simulation tutorials", "language": "Python", "stars": 0, "fork": true, "pushed": "2025-08-21"},
-    {"name": "RL-for-KUKA-pick-and-place", "description": "Reinforcement learning for KUKA pick-and-place", "language": "Python", "stars": 0, "fork": true, "pushed": "2025-08-06"},
-    {"name": "Camera-Calibration-with-ChArUco-Board", "description": "Camera calibration with a ChArUco board", "language": "Python", "stars": 0, "fork": true, "pushed": "2025-07-30"},
-    {"name": "ITECH_HopsExample", "description": "Grasshopper Hops example", "language": "Python", "stars": 0, "fork": true, "pushed": "2023-11-29"}
+    {
+      "name": "JonasGorges",
+      "description": "Config files for my GitHub profile.",
+      "language": "Python",
+      "stars": 0,
+      "fork": false,
+      "pushed": "2026-12-05"
+    },
+    {
+      "name": "pybullet-tutorials",
+      "description": "A collection of tutorials for using a robotic manipulator arm in pybullet",
+      "language": "Python",
+      "stars": 0,
+      "fork": true,
+      "pushed": "2025-08-21"
+    },
+    {
+      "name": "RL-for-KUKA-pick-and-place",
+      "description": "PPO, DQN and Dueling-DQN reinforcement learning algorithms implementation for pick and place using KUKA on PyBullet",
+      "language": "Python",
+      "stars": 0,
+      "fork": true,
+      "pushed": "2025-08-06"
+    },
+    {
+      "name": "Camera-Calibration-with-ChArUco-Board",
+      "description": "Camera intrinsic parameters estimation using a ChArUco board",
+      "language": "Python",
+      "stars": 0,
+      "fork": true,
+      "pushed": "2025-07-30"
+    },
+    {
+      "name": "Computational-Design-Assignment",
+      "description": "ITECH - Final Assignment in Computational Design Class",
+      "language": "Python",
+      "stars": 0,
+      "fork": false,
+      "pushed": "2024-02-28"
+    },
+    {
+      "name": "ITECH_HopsExample",
+      "description": "",
+      "language": "Python",
+      "stars": 0,
+      "fork": true,
+      "pushed": "2023-11-29"
+    }
   ]
 }

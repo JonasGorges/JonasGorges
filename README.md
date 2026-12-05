@@ -30,7 +30,7 @@ Interdisciplinary engineer combining hands-on robotics with design thinking and 
 <!--live:start-->
 **2** repos<br>
 **0** stars<br>
-**9** contributions<br>
+**10** contributions<br>
 **2** followers
 <!--live:end-->
 
