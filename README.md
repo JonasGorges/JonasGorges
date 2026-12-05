@@ -1,7 +1,7 @@
 <p align="center"><sub>PROFILE · JONASGORGES · LIVE</sub></p>
 
 <p align="center">
-  <img src="./assets/hero.svg" width="100%" alt="Jonas Gorges, Robotic Proof of Concept Engineer: dotted 3D wordmark next to an ASCII portrait, with live GitHub stats" />
+  <img src="./assets/hero.svg?v=poc" width="100%" alt="Jonas Gorges, Robotic Proof of Concept Engineer: dotted 3D wordmark next to an ASCII portrait, with live GitHub stats" />
 </p>
 
 <p align="center"><b>Robotic Proof of Concept (PoC) Engineer</b> · Stuttgart</p>
