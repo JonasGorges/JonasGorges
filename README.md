@@ -113,7 +113,7 @@ Open source · ⭐ 0
 
 <p align="center"><img src="./assets/trail.svg" width="100%" alt="Contribution calendar of the last year as a field of stars" /></p>
 
-<p align="center"><sub><!--streak:start-->1 day current streak · 3 active days<!--streak:end--></sub></p>
+<p align="center"><sub><!--streak:start-->0 day current streak · 3 active days<!--streak:end--></sub></p>
 
 <p align="center">✦ ──────────────────────────────── ✦</p>
 
